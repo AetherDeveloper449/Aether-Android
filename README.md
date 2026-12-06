@@ -1,95 +1,78 @@
-Aether Android
 
-One platform. Multiple Possibilities.
+# Aether Android
+
+**One platform. Multiple Possibilities.**
 
 Aether is an Android application focused on a clean, adaptive, and unified user experience.
 
-The Android edition brings the Aether experience to a new platform, built with modern Android technologies.
+---
 
-Overview
+## Overview
 
-* Project: Aether Android
-* Current Version: 1.0.0
-* Development Status: Early Development
-* Platform: Android
-* Minimum Android Version: Android 8.0 (Oreo)
-* Target SDK: Android 15 (API 35)
+- **Project:** Aether Android
+- **Version:** 1.0.0
+- **Status:** Early Development
+- **Platform:** Android
+- **Minimum Android Version:** Android 8.0 (Oreo)
+- **Target SDK:** Android 15 (API 35)
 
-Core Sections
+## Core Sections
 
-Aether is designed around five core sections:
+| Section | Description |
+|---|---|
+| **Home** | Your personal space |
+| **Space** | Explore your workspace |
+| **Intelligence** | Discover smarter experiences |
+| **Creator** | Bring ideas to life |
+| **Settings** | Customize Aether |
 
-Section	Purpose
-Home	Your personal space
-Space	Explore your workspace
-Intelligence	Discover smarter experiences
-Creator	Bring ideas to life
-Settings	Customize Aether
+## Design Philosophy
 
-Design Philosophy
-
-Aether follows an adaptive and minimal design philosophy.
+Aether follows an **adaptive** and **minimal** design philosophy.
 
 Our goal is to create an experience that feels simple, organized, and consistent across different devices.
 
-Technology
+## Technology
 
-* Kotlin
-* Jetpack Compose
-* Material 3
-* Android Gradle Plugin
-* Gradle
+- Kotlin
+- Jetpack Compose
+- Material 3
+- Android Gradle Plugin
+- Gradle
 
-Compatibility
+## Compatibility
 
-Aether Android currently targets Android 15 (API 35) and supports Android 8.0 (API 26) as its minimum platform version.
+- Minimum: Android 8.0 (API 26)
+- Target: Android 15 (API 35)
 
-Compatibility on individual devices is still being tested.
+## Building
 
-Building
+Requirements:
 
-The project uses:
+- JDK 17
+- Gradle 8.9
+- Android SDK 35
 
-* JDK 17
-* Gradle 8.9
-* Android SDK 35
+Build command:
 
-Build a debug APK with:
-
+```bash
 gradle --no-daemon assembleDebug
+```
 
-The generated APK is located at:
+Output:
 
+```text
 app/build/outputs/apk/debug/app-debug.apk
+```
 
-Project Structure
+## Development Status
 
-Aether-Android/
-├── app/
-│   ├── src/
-│   │   └── main/
-│   │       ├── java/
-│   │       └── AndroidManifest.xml
-│   └── build.gradle.kts
-├── .github/
-│   └── workflows/
-│       └── android.yml
-├── build.gradle.kts
-├── settings.gradle.kts
-└── README.md
+Aether Android is currently under active development.
 
-Development
+Features and interface elements may change as development progresses.
 
-Aether Android is under active development.
+---
 
-Features, interface elements, and platform compatibility may change as development progresses.
-
-Vision
-
-One platform. Multiple Possibilities.
-
-Aether aims to bring a unified experience across platforms, making technology feel more connected, accessible, and personal.
-
-⸻
+**One platform. Multiple Possibilities.**
 
 © 2026 Aether. All rights reserved.

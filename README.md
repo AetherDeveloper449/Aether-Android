@@ -1,16 +1,15 @@
-
 # Aether Android
 
 **One platform. Multiple Possibilities.**
 
-Aether is an Android application focused on a clean, adaptive, and unified user experience.
+Aether is an Android application focused on delivering a clean, adaptive, and unified user experience.
 
 ---
 
 ## Overview
 
 - **Project:** Aether Android
-- **Version:** 1.0.0
+- **Version:** 1.0.0-beta.1
 - **Status:** Early Development
 - **Platform:** Android
 - **Minimum Android Version:** Android 8.0 (Oreo)
@@ -18,13 +17,15 @@ Aether is an Android application focused on a clean, adaptive, and unified user 
 
 ## Core Sections
 
+Aether features five core sections designed to provide a unified experience.
+
 | Section | Description |
 |---|---|
 | **Home** | Your personal space |
 | **Space** | Explore your workspace |
 | **Intelligence** | Discover smarter experiences |
 | **Creator** | Bring ideas to life |
-| **Settings** | Customize Aether |
+| **Settings** | Customize your Aether experience |
 
 ## Design Philosophy
 
@@ -34,6 +35,8 @@ Our goal is to create an experience that feels simple, organized, and consistent
 
 ## Technology
 
+Aether Android is built with modern Android development technologies.
+
 - Kotlin
 - Jetpack Compose
 - Material 3
@@ -42,37 +45,21 @@ Our goal is to create an experience that feels simple, organized, and consistent
 
 ## Compatibility
 
-- Minimum: Android 8.0 (API 26)
-- Target: Android 15 (API 35)
+| Requirement | Version |
+|---|---|
+| Minimum Android | Android 8.0 (API 26) |
+| Target Android | Android 15 (API 35) |
+| Java | JDK 17 |
 
 ## Building
 
-Requirements:
+### Requirements
 
 - JDK 17
 - Gradle 8.9
 - Android SDK 35
 
-Build command:
+### Build Command
 
 ```bash
 gradle --no-daemon assembleDebug
-```
-
-Output:
-
-```text
-app/build/outputs/apk/debug/app-debug.apk
-```
-
-## Development Status
-
-Aether Android is currently under active development.
-
-Features and interface elements may change as development progresses.
-
----
-
-**One platform. Multiple Possibilities.**
-
-© 2026 Aether. All rights reserved.

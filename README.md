@@ -1,3 +1,4 @@
+
 # Aether Android
 
 **One platform. Multiple Possibilities.**
@@ -63,3 +64,24 @@ Aether Android is built with modern Android development technologies.
 
 ```bash
 gradle --no-daemon assembleDebug
+```
+
+### Output
+
+```text
+app/build/outputs/apk/debug/app-debug.apk
+```
+
+## Development Status
+
+Aether Android is currently under active development.
+
+This is an early beta project. Features, functionality, and interface elements may change as development progresses.
+
+Feedback and suggestions are welcome.
+
+---
+
+**One platform. Multiple Possibilities.**
+
+© 2026 Aether. All rights reserved.

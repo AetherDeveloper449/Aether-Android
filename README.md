@@ -87,11 +87,11 @@ Aether Android is currently under active development. Features, functionality, a
 
 Download the latest release from:
 
-[**Aether Android — GitHub Releases**](https://github.com/wiimodder1447-bot/Aether-Android/releases)
+[**Aether Android — GitHub Releases**](https://github.com/AetherDeveloper449/Aether-Android/releases)
 
 ## Feedback
 
-Feedback, suggestions, and bug reports are welcome through [GitHub Issues](https://github.com/wiimodder1447-bot/Aether-Android/issues).
+Feedback, suggestions, and bug reports are welcome through [GitHub Issues](https://github.com/AetherDeveloper449/Aether-Android/issues).
 
 ## License
 

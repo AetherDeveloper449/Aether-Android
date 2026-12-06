@@ -1,20 +1,22 @@
 
 # Aether Android
 
-**One platform. Multiple Possibilities.**
+### One platform. Multiple Possibilities.
 
-Aether is an Android application focused on delivering a clean, adaptive, and unified user experience.
+Aether is an adaptive Android platform designed to bring intelligence, customization, and a unified user experience to Android devices.
+
+Built around simplicity and adaptability, Aether brings essential tools, personalized workspaces, and intelligent features together in one experience.
 
 ---
 
 ## Overview
 
 - **Project:** Aether Android
-- **Version:** 1.0.0-beta.1
-- **Status:** Early Development
 - **Platform:** Android
+- **Version:** 1.0.0-beta.1
+- **Release Channel:** Public Beta
+- **Development Status:** Early Development
 - **Minimum Android Version:** Android 8.0 (Oreo)
-- **Target SDK:** Android 15 (API 35)
 
 ## Core Sections
 
@@ -22,7 +24,7 @@ Aether features five core sections designed to provide a unified experience.
 
 | Section | Description |
 |---|---|
-| **Home** | Your personal space |
+| **Home** | Your personal starting point |
 | **Space** | Explore your workspace |
 | **Intelligence** | Discover smarter experiences |
 | **Creator** | Bring ideas to life |
@@ -30,13 +32,13 @@ Aether features five core sections designed to provide a unified experience.
 
 ## Design Philosophy
 
-Aether follows an **adaptive** and **minimal** design philosophy.
+Aether follows an **adaptive**, **minimal**, and **unified** design philosophy.
 
-Our goal is to create an experience that feels simple, organized, and consistent across different devices.
+Our goal is to create an experience that feels intuitive, organized, and consistent across different devices.
 
 ## Technology
 
-Aether Android is built with modern Android development technologies.
+Aether Android is built using modern Android development technologies.
 
 - Kotlin
 - Jetpack Compose
@@ -44,12 +46,14 @@ Aether Android is built with modern Android development technologies.
 - Android Gradle Plugin
 - Gradle
 
-## Compatibility
+## Platform Requirements
 
 | Requirement | Version |
 |---|---|
 | Minimum Android | Android 8.0 (API 26) |
 | Target Android | Android 15 (API 35) |
+| Development Language | Kotlin |
+| UI Framework | Jetpack Compose |
 | Java | JDK 17 |
 
 ## Building
@@ -72,13 +76,26 @@ gradle --no-daemon assembleDebug
 app/build/outputs/apk/debug/app-debug.apk
 ```
 
-## Development Status
+## Current Release
 
-Aether Android is currently under active development.
+- **Version:** 1.0.0-beta.1
+- **Release Channel:** Public Beta
 
-This is an early beta project. Features, functionality, and interface elements may change as development progresses.
+Aether Android is currently under active development. Features, functionality, and interface elements may change during the beta period.
 
-Feedback and suggestions are welcome.
+## Installation
+
+Download the latest release from:
+
+[**Aether Android — GitHub Releases**](https://github.com/wiimodder1447-bot/Aether-Android/releases)
+
+## Feedback
+
+Feedback, suggestions, and bug reports are welcome through [GitHub Issues](https://github.com/wiimodder1447-bot/Aether-Android/issues).
+
+## License
+
+License information will be announced separately.
 
 ---
 

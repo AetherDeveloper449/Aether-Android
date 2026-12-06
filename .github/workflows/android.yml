@@ -25,6 +25,25 @@ jobs:
           distribution: temurin
           java-version: 17
 
+      - name: Diagnose Android Manifest
+        run: |
+          echo "===== Manifest file content ====="
+          cat -n app/src/main/AndroidManifest.xml
+
+          echo "===== XML validation ====="
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+
+          path = "app/src/main/AndroidManifest.xml"
+
+          try:
+              ET.parse(path)
+              print("SUCCESS: Manifest XML is valid.")
+          except ET.ParseError as e:
+              print(f"ERROR: {e}")
+              raise
+          PY
+
       - name: Set up Android SDK
         uses: android-actions/setup-android@v4
 

@@ -1,50 +1,79 @@
-
 # Aether Android
 
 ### One platform. Multiple Possibilities.
 
-Aether is an adaptive Android platform designed to bring intelligence, customization, and a unified user experience to Android devices.
+Aether is an adaptive Android app designed to bring a customizable workspace, intelligent tools, and unified controls into one consistent experience.
 
-Built around simplicity and adaptability, Aether brings essential tools, personalized workspaces, and intelligent features together in one experience.
+Built with Kotlin and Jetpack Compose, Aether follows the same core product structure across Android and iOS while respecting each platform's design conventions.
 
 ---
 
 ## Overview
 
-- **Project:** Aether Android
-- **Platform:** Android
-- **Version:** 1.0.0-beta.1
-- **Release Channel:** Public Beta
-- **Development Status:** Early Development
-- **Minimum Android Version:** Android 8.0 (Oreo)
-
-## Core Sections
-
-Aether features five core sections designed to provide a unified experience.
-
-| Section | Description |
+| | |
 |---|---|
-| **Home** | Your personal starting point |
-| **Space** | Explore your workspace |
-| **Intelligence** | Discover smarter experiences |
-| **Creator** | Bring ideas to life |
-| **Settings** | Customize your Aether experience |
+| **Platform** | Android |
+| **Current version** | 1.0.0-beta.1 |
+| **Release channel** | Public Beta |
+| **Development status** | Early development |
+| **Minimum Android version** | Android 8.0 (API 26) |
+
+## App Navigation
+
+Aether uses the same five primary navigation sections as the iOS version:
+
+| Section | Direction |
+|---|---|
+| **Home** | Welcome screen and customizable cards |
+| **Space** | Personal workspace |
+| **Intelligence** | AI assistance and information analysis |
+| **Control** | Unified controls and quick access |
+| **Settings** | Preferences and configuration |
+
+Home customization is implemented in the current Android build. Space, Intelligence, Control, and Settings currently display placeholder screens while their features are developed.
+
+## Home Cards
+
+The Home experience includes five customizable cards:
+
+- Your Space
+- Intelligence
+- Control
+- Creator
+- Adaptive Space
+
+Cards can be shown or hidden, reordered, and restored to their default arrangement. Layout preferences are saved locally on the device.
+
+**Creator is a Home card and planned core component, not a top-level navigation section.** This matches the current iOS navigation structure.
+
+## Planned Core Components
+
+| Component | Direction |
+|---|---|
+| **Aether Intelligence** | AI assistance and information analysis |
+| **Aether Adaptive** | An adaptable workspace and interface |
+| **Aether Control** | Unified controls and quick access |
+| **Aether Creator** | Customizable modules and personal workspaces |
+| **Aether Core** | Settings, preferences, and foundational services |
+
+These describe the project's intended direction; not all components are implemented in the current beta.
+
+## Cross-Platform Consistency
+
+Aether Android and Aether iOS share the same product architecture, navigation model, and core feature direction. Their interfaces are implemented natively with Jetpack Compose and SwiftUI respectively.
+
+See [the Cross-Platform Consistency Plan](https://github.com/AetherDeveloper449/Aether-Android/blob/main/docs/CROSS_PLATFORM_CONSISTENCY.md).
 
 ## Design Philosophy
 
 Aether follows an **adaptive**, **minimal**, and **unified** design philosophy.
 
-Our goal is to create an experience that feels intuitive, organized, and consistent across different devices.
-
 ## Technology
 
-Aether Android is built using modern Android development technologies.
-
-- Kotlin
-- Jetpack Compose
-- Material 3
-- Android Gradle Plugin
-- Gradle
+- **Language:** Kotlin
+- **UI framework:** Jetpack Compose
+- **Design system:** Material 3
+- **Build system:** Gradle
 
 ## Platform Requirements
 
@@ -52,46 +81,32 @@ Aether Android is built using modern Android development technologies.
 |---|---|
 | Minimum Android | Android 8.0 (API 26) |
 | Target Android | Android 15 (API 35) |
-| Development Language | Kotlin |
-| UI Framework | Jetpack Compose |
 | Java | JDK 17 |
 
 ## Building
-
-### Requirements
 
 - JDK 17
 - Gradle 8.9
 - Android SDK 35
 
-### Build Command
-
-```bash
+~~~bash
 gradle --no-daemon assembleDebug
-```
+~~~
 
-### Output
-
-```text
-app/build/outputs/apk/debug/app-debug.apk
-```
+Output: app/build/outputs/apk/debug/app-debug.apk
 
 ## Current Release
 
 - **Version:** 1.0.0-beta.1
-- **Release Channel:** Public Beta
-
-Aether Android is currently under active development. Features, functionality, and interface elements may change during the beta period.
+- **Release channel:** Public Beta
 
 ## Installation
-
-Download the latest release from:
 
 [**Aether Android — GitHub Releases**](https://github.com/AetherDeveloper449/Aether-Android/releases)
 
 ## Feedback
 
-Feedback, suggestions, and bug reports are welcome through [GitHub Issues](https://github.com/AetherDeveloper449/Aether-Android/issues).
+[GitHub Issues](https://github.com/AetherDeveloper449/Aether-Android/issues)
 
 ## License
 

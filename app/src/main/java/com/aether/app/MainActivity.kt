@@ -172,10 +172,16 @@ private fun HomeCustomizationDialog(
                         verticalAlignment = Alignment.CenterVertically) {
                         Checkbox(card.isVisible, { onToggleCard(card.id) })
                         Text(card.title, Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
-                        TextButton(index > 0, { onMoveCard(index, index - 1) },
-                            contentPadding = PaddingValues(horizontal = 8.dp)) { Text("↑") }
-                        TextButton(index < cards.lastIndex, { onMoveCard(index, index + 1) },
-                            contentPadding = PaddingValues(horizontal = 8.dp)) { Text("↓") }
+                        TextButton(
+                            onClick = { onMoveCard(index, index - 1) },
+                            enabled = index > 0,
+                            contentPadding = PaddingValues(horizontal = 8.dp)
+                        ) { Text("↑") }
+                        TextButton(
+                            onClick = { onMoveCard(index, index + 1) },
+                            enabled = index < cards.lastIndex,
+                            contentPadding = PaddingValues(horizontal = 8.dp)
+                        ) { Text("↓") }
                     }
                 }
             }
